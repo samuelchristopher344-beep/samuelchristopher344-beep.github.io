@@ -251,3 +251,7 @@ main { flex: 1; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+.shot.wide img { aspect-ratio: 16/10; }
+.wing-gallery { margin-top: 1.5rem; }
+.wing-link { margin-top: 1.5rem; }
