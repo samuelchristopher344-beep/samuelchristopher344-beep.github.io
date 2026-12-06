@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Twin-tail jet with two rocket smoke trails">
+  <rect width="1200" height="750" fill="#0c121c"/>
+  <g stroke="#1c3148" stroke-width="1" fill="none" opacity="0.85">
+    <path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200M0 400H1200M0 480H1200M0 560H1200M0 640H1200"/>
+    <path d="M80 0V750M160 0V750M240 0V750M320 0V750M400 0V750M480 0V750M560 0V750M640 0V750M720 0V750M800 0V750M880 0V750M960 0V750M1040 0V750M1120 0V750"/>
+  </g>
+  <path d="M90 610 C 220 520, 340 430, 470 390" fill="none" stroke="#d7e4f2" stroke-width="18" stroke-linecap="round" opacity="0.28"/>
+  <path d="M140 640 C 280 530, 400 450, 520 420" fill="none" stroke="#f4f7fb" stroke-width="10" stroke-linecap="round" opacity="0.55"/>
+  <path d="M70 560 C 210 470, 360 360, 500 300" fill="none" stroke="#d7e4f2" stroke-width="16" stroke-linecap="round" opacity="0.22"/>
+  <path d="M120 590 C 250 490, 390 390, 530 340" fill="none" stroke="#f7fbff" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+  <g transform="translate(690 250) rotate(-28)">
+    <path d="M-20 0 L210 0 L250 -8 L210 18 L-20 18 Z" fill="#c5d0dc"/>
+    <path d="M40 0 L150 -78 L168 -62 L70 8 Z" fill="#9aabbc"/>
+    <path d="M40 18 L150 96 L168 80 L70 10 Z" fill="#8ea0b2"/>
+    <path d="M-70 4 L20 4 L8 14 L-70 14 Z" fill="#b7c4d1"/>
+    <path d="M-70 4 L20 14 L8 4 L-70 14 Z" fill="#d5dee7"/>
+    <path d="M150 -6 L210 -6 L198 -48 L176 -42 Z" fill="#8fe06a"/>
+    <path d="M150 24 L210 24 L198 66 L176 58 Z" fill="#8fe06a"/>
+    <path d="M168 -4 L250 6 L168 16 Z" fill="#e7eef5"/>
+    <circle cx="188" cy="9" r="5" fill="#143044"/>
+    <path d="M-92 9 L-18 9" stroke="#ffd27a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-118 9 L-96 9" stroke="#fff6d8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="none" stroke="#8fe06a" stroke-width="1.4" opacity="0.8">
+    <path d="M78 78 H210 M78 78 V150"/>
+    <path d="M990 78 H1122 M1122 78 V150"/>
+    <path d="M78 600 H210 M78 672 V600"/>
+  </g>
+  <text x="92" y="118" fill="#8fe06a" font-family="ui-monospace, monospace" font-size="18">PITCH / ROLL / YAW</text>
+  <text x="92" y="146" fill="#9aab96" font-family="ui-monospace, monospace" font-size="14">PHONE · TABLET · BROWSER</text>
+  <text x="860" y="118" fill="#d7e4f2" font-family="ui-monospace, monospace" font-size="18">SKY VANGUARD</text>
+  <text x="860" y="146" fill="#9aab96" font-family="ui-monospace, monospace" font-size="14">ROCKET TRAIL STUDY</text>
+</svg>

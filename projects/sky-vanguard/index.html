@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sky Vanguard — Flight Controls | christoflightX-1</title>
+  <meta name="description" content="A browser flight prototype for pitch, roll, yaw, runway rotation, and rocket smoke trails that stay visible on a phone or a computer.">
+  <meta name="google-site-verification" content="QV-zn-4K5jLdPcIk-giPRcMgl0IxZz-NOOvC_nNxdFY">
+  <meta name="google-adsense-account" content="ca-pub-1758802460740402">
+  <meta name="theme-color" content="#080b12">
+  <link rel="canonical" href="https://samuelchristopher344-beep.github.io/projects/sky-vanguard/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preload" href="/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="8" r="2" fill="currentColor"/><circle cx="24" cy="8" r="2" fill="currentColor"/><circle cx="8" cy="24" r="2" fill="currentColor"/><circle cx="24" cy="24" r="2" fill="currentColor"/><path d="M8 8h16M8 24h16M8 8v16M24 8v16" stroke="currentColor" stroke-width="1.2" opacity=".55"/></svg><span>christoflightX-1</span></a>
+    <nav class="desk"><a href="/">Home</a><a href="/projects/" aria-current="page">Projects</a><a href="/innovations/">Innovations</a><a href="/experiments/">Experiments</a><a href="/wiki/">Wiki</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile" hidden><a href="/">Home</a><a href="/projects/" aria-current="page">Projects</a><a href="/innovations/">Innovations</a><a href="/experiments/">Experiments</a><a href="/wiki/">Wiki</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+</header><main><article class="detail">
+  <a class="back" href="/projects/">← Projects</a>
+  <p class="kicker">Aerospace Software</p>
+  <div class="title-row"><h1>Sky Vanguard — Flight Controls</h1><span class="badge">In build</span></div>
+  <p class="lede left">A browser flight prototype for studying pitch, roll, yaw, runway rotation, and how the same controls work when a phone is upright, turned sideways, or sitting next to a keyboard.</p>
+  <figure class="hero-fig">
+    <img src="/assets/projects/sky-vanguard.svg" alt="Diagram of a twin-tail jet leaving two rocket smoke trails.">
+    <figcaption>Study sketch: the jet can rotate in any direction, and each rocket keeps a long smoke trail so the path stays visible.</figcaption>
+  </figure>
+  <section class="prose-block"><h2>Project status</h2><p class="muted">Sky Vanguard is a digital prototype, not a finished aircraft. It is a way to practice the ideas behind flight controls before they go into hardware. You walk out to the jet, roll down the runway, rotate for takeoff, and then fly with pitch, roll, and yaw.</p><p class="muted">The same scene has to stay playable on an Android phone, an iPhone, and a desktop browser. Turning the phone must resize the view instead of cropping the controls off the screen.</p></section>
+  <section class="prose-block"><h2>Current focus</h2><ul class="ticks"><li>Pitch, roll, and yaw that stay stable while the jet turns</li><li>Runway roll and rotate, so takeoff is a procedure and not an instant jump</li><li>Touch controls for portrait and landscape, plus keyboard controls on a computer</li><li>Rocket smoke trails that stay on screen long enough to read the path</li></ul></section>
+  <section class="prose-block"><h2>Why the smoke trails</h2><p class="muted">A rocket that is only a small shape disappears against the sky. A long white trail, like the smoke behind a real rocket, shows where it launched, how it curved, and where it went. That makes the path something you can study, not just a flash.</p></section>
+  <section class="prose-block"><h2>What I am learning</h2><ul class="ticks"><li>How heading, pitch, and roll combine when a craft turns</li><li>How a WebGL view has to measure the screen again after a phone rotates</li><li>How a thumb stick and keyboard can drive the same control inputs</li><li>How a trail of positions becomes a visible smoke ribbon</li></ul></section>
+  <section class="prose-block"><h2>Build progress</h2><ul class="ticks"><li>Current stage — Flight model, runway takeoff, and on-screen instruments are in the prototype.</li><li>Next step — Keep the view correct in every orientation, and make rocket trails read clearly.</li><li>Future work — Compare the software controls with the drone airframe once that frame is ready to fly.</li></ul></section>
+  <section class="prose-block"><h2>Continue</h2><ul class="continue"><li><a href="https://github.com/samuelchristopher344-beep/sky-vanguard-fighter"><span>Source code on GitHub</span><i>↗</i></a></li><li><a href="/projects/drone/"><span>Drone prototype — first build</span><i>↗</i></a></li><li><a href="/experiments/prototype-testing/"><span>Prototype testing</span><i>↗</i></a></li></ul></section>
+  <div class="cta-box">
+    <p class="brand-name">Follow the work</p>
+    <p class="muted">Questions or technical feedback: <a href="mailto:samuelchristopher344@gmail.com">samuelchristopher344@gmail.com</a></p>
+    <a class="btn" href="/contact/">Contact about this <i>↗</i></a>
+  </div>
+</article></main><footer class="site-footer">
+  <div class="foot-top">
+    <div>
+      <p class="brand-name">christoflightX-1</p>
+      <p class="muted">Engineering Ideas. Building the Future.</p>
+    </div>
+    <div class="foot-nav"><a href="/">Home</a><a href="/projects/">Projects</a><a href="/innovations/">Innovations</a><a href="/experiments/">Experiments</a><a href="/wiki/">Wiki</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></div>
+  </div>
+  <div class="foot-bottom"><p>© 2026 christoflightX-1. All rights reserved.</p></div>
+</footer>
+<script src="/js/site.js"></script>
+</body>
+</html>
